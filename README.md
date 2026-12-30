@@ -4,7 +4,7 @@
 
 I am looking for a **research or engineering internship** (end-of-studies project, up to 6 months) in computer vision, LLM agents or explainable AI.
 
-🌐 [gninediarra.dev](https://gninediarra.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/gnine-diarra) · 🎬 [Project demos on YouTube](https://www.youtube.com/@GnineDiarra)
+🌐 [gninediarra.dev](https://gninediarra.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/gnine-diarra)
 
 ## Featured work
 
